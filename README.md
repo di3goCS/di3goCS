@@ -1,62 +1,49 @@
+<div align="center">
 
-<h3 align="center"> Hi, I'm Diego :flushed: </h3>
-  
- <img align="right" 
-  src="https://media0.giphy.com/media/E6jscXfv3AkWQ/giphy.gif"
-  width="40%"/>
+# Di3goCS_
 
-- Software Engineer
-- Pursuing B.S. in Computer Engineering at Universidade Estadual de Feira de Santana (UEFS)
-- Systems Development Technician Degree at National Service of Industrial Learning (SENAI)
-- Sometimes, teachs at programming workshops :thought_balloon:
+**Software Engineer @ Embraer · Computer Engineering @ UEFS · Computing Education Researcher**
 
-<details open>
-  <summary>
-    <strong> :man_technologist: Tech Skills </strong>
-   </summary>
-  <ul markdown="1">
-    
-  #### Back-end
-  ![](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-  ![](https://img.shields.io/badge/php-%23777BB4.svg?&style=for-the-badge&logo=php&logoColor=white)
-  ![](https://img.shields.io/badge/laravel%20-%23FF2D20.svg?&style=for-the-badge&logo=laravel&logoColor=white)
-  ![](https://img.shields.io/badge/Insomnia-5849be?style=for-the-badge&logo=Insomnia&logoColor=white)
-  ![](https://img.shields.io/badge/Xampp-F37623?style=for-the-badge&logo=xampp&logoColor=white)
-  ![](https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white)
-  ![](https://img.shields.io/badge/c%20-%2300599C.svg?&style=for-the-badge&logo=c&logoColor=white)
-  ![](https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white)
-  ![](https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-diegocs.dev-121215?style=flat-square&logo=googlechrome&logoColor=22C55E)](https://diegocs.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-di3gocs-121215?style=flat-square&logo=linkedin&logoColor=22C55E)](https://www.linkedin.com/in/di3goCS/)
+[![Email](https://img.shields.io/badge/Email-diego.cs282@gmail.com-121215?style=flat-square&logo=gmail&logoColor=22C55E)](mailto:diego.cs282@gmail.com)
+[![DEV.to](https://img.shields.io/badge/DEV.to-di3gocs-121215?style=flat-square&logo=devdotto&logoColor=22C55E)](https://dev.to/di3gocs)
+[![GitHub Followers](https://img.shields.io/github/followers/di3gocs?style=flat-square&color=121215&labelColor=121215&logo=github&logoColor=22C55E)](https://github.com/di3goCS)
 
-  
-  #### Front-End
-  ![](https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white) 
-  ![](https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white)
-  ![](https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-  ![](https://img.shields.io/badge/react-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=white)
-  ![](https://img.shields.io/badge/bootstrap-%23563D7C.svg?&style=for-the-badge&logo=bootstrap&logoColor=white)
-  ![](https://img.shields.io/badge/jquery-%230769AD.svg?&style=for-the-badge&logo=jquery&logoColor=white)
-  ![](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
+</div>
 
+---
 
-    
-  #### Mobile
-  ![](https://img.shields.io/badge/dart-%230175C2.svg?&style=for-the-badge&logo=dart&logoColor=white)
-  ![](https://img.shields.io/badge/Flutter%20-%2302569B.svg?&style=for-the-badge&logo=Flutter&logoColor=white)
-  </ul>
-</details>
+### `01.` About
 
-[![GitHub di3goCS](https://img.shields.io/github/followers/di3gocs?label=follow&style=social)](https://github.com/di3goCS)
-[![Blog Badge](https://img.shields.io/badge/Blog-di3gocs.github.io-black)](https://di3gocs.github.io)
-[![Linkedin Badge](https://img.shields.io/badge/-di3gocs-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/di3goCS/)](https://www.linkedin.com/in/di3goCS/)
-[![Gmail Badge](https://img.shields.io/badge/-diegosilva@ecomp.uefs.br-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:diegosilva@ecomp.uefs.br)](mailto:diegosilva@ecomp.uefs.br)
-<a href="https://dev.to/di3gocs">
-  <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Diego Silva's DEV Profile" height="30" width="30">
-</a>
+<img align="right" src="./pixel.png" width="140" alt="Diego pixel art" />
 
-### :bar_chart: My Github Stats:
-<div>
-  <a href="https://github.com/di3goCS">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=di3goCs&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=di3goCS&layout=compact&langs_count=7&theme=react"/>  
-<div>
+- Software Engineer building scalable backend solutions, APIs, microservices, and cloud systems.
+- Previously **Associate Software Engineer** at **Tempest Security Intelligence** (2022–2025).
+- Finishing **B.S. in Computer Engineering** at **UEFS** (2018–2026) · **Systems Development Technician** at **SENAI** (2019).
+- **Google Cloud Certified — Associate Cloud Engineer**.
+- Computing education researcher (introductory programming & generative AI) and Python instructor.
+- Alumni of **EcompJr** (former President) and **PET Engenharias UEFS**.
 
+---
+
+### `02.` Tech Stack
+
+**Backend & Cloud**
+![Java](https://img.shields.io/badge/Java-121215?style=flat-square&logo=openjdk&logoColor=22C55E)
+![Go](https://img.shields.io/badge/Go-121215?style=flat-square&logo=go&logoColor=22C55E)
+![Python](https://img.shields.io/badge/Python-121215?style=flat-square&logo=python&logoColor=22C55E)
+![Node.js](https://img.shields.io/badge/Node.js-121215?style=flat-square&logo=nodedotjs&logoColor=22C55E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121215?style=flat-square&logo=postgresql&logoColor=22C55E)
+![Docker](https://img.shields.io/badge/Docker-121215?style=flat-square&logo=docker&logoColor=22C55E)
+![AWS](https://img.shields.io/badge/AWS-121215?style=flat-square&logo=amazonaws&logoColor=22C55E)
+![GCP](https://img.shields.io/badge/GCP-121215?style=flat-square&logo=googlecloud&logoColor=22C55E)
+![C](https://img.shields.io/badge/C-121215?style=flat-square&logo=c&logoColor=22C55E)
+
+**Web**
+![TypeScript](https://img.shields.io/badge/TypeScript-121215?style=flat-square&logo=typescript&logoColor=22C55E)
+![JavaScript](https://img.shields.io/badge/JavaScript-121215?style=flat-square&logo=javascript&logoColor=22C55E)
+![React](https://img.shields.io/badge/React-121215?style=flat-square&logo=react&logoColor=22C55E)
+![Next.js](https://img.shields.io/badge/Next.js-121215?style=flat-square&logo=nextdotjs&logoColor=22C55E)
+![HTML5](https://img.shields.io/badge/HTML5-121215?style=flat-square&logo=html5&logoColor=22C55E)
+![CSS3](https://img.shields.io/badge/CSS3-121215?style=flat-square&logo=css3&logoColor=22C55E)
